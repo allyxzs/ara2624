@@ -1,0 +1,36 @@
+# ARA 2624 — Landscape Guide · Deserts (local-first static agent)
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node / test artefacts (tests run with plain `node tests/run.mjs`)
+node_modules/
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Local guiding data — keep client details and private tracks out of git
+clients-local/
+*.gpx
+.env
+.env.*
+!.env.example
+
+# Build / deploy output (GitHub Pages deploys from source via Actions)
+dist/
+build/
+_site/
+.cache/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
